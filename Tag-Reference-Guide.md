@@ -82,7 +82,12 @@ Not used much anymore, but internally, it can be used to view the internal debug
 ***
 
 ###{adminbar} 
-Displays the admin bar when logged in and it's allowed via permissions. NOTE: All internal admin pages use the Bootstrap framework. While it's included in the base system, its not forced in templates. You MUST include the Bootstrap CSS/JS files to use the Admin Bar.
+Displays the admin bar when logged in and it's allowed via permissions. NOTE: All internal admin pages use the Bootstrap 3 framework. Bootstrap s not forced in templates. You MUST include the Bootstrap CSS/JS files to use the Admin Bar. We recommend the CDN version.
+
+`<script type="text/javascript" src="http://code.jquery.com/jquery-1.9.1.min.js"></script>
+<script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.10.3/jquery-ui.min.js"></script>
+<script type="text/javascript" src="//netdna.bootstrapcdn.com/bootstrap/3.1.0/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.1.0/css/bootstrap.min.css" type="text/css">`
 
 # Optional Tags
 
