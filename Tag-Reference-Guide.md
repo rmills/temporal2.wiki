@@ -89,3 +89,6 @@ Displays the admin bar when logged in and it's allowed via permissions. NOTE: Al
 ### {z1} -> {z20}
 
 _{z1}_ to _{z20}_ are the only default tags that require being wrapped in html. This is only required if you're using the default Rich and Raw editors. There has been some debate if they should just include what they need by default. It's a complex answer, but due to different requirements depending on what editor is loaded we can give more freedom to write new editor modules by not forcing our HTML syntax.
+
+When using the default editors:
+`<div class="zone" id="z1">{z1}</div>`
