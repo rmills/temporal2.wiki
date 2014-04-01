@@ -67,12 +67,12 @@ Used to set all css, this is used by internal Modules and Addon's. It MUST be be
 ***
 
 ###{scripts} 
-Sets all JS and header `<script>` tags. Anything not required for _onLoad_ should be set via _{footer}_.
+Sets all JavaScript `<script>` tags and should be place after the content in the body.
 
 ***
 
 ###{footer} 
-Should be placed after all HTML, used for multiple types of content. All late JS should be set on this tag.
+Legacy, Should be placed after all HTML, used for multiple types of content. Some late JS from old modules will be set on this tag.
 
 ***
 
